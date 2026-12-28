@@ -12,9 +12,9 @@
 
 ## 下载 Kanso
 
-**[下载 Kanso 1.2.1 Windows 安装包（129 MB）](https://github.com/kkse7en/Kanso-Download/releases/download/v1.2.1/kanso-1.2.1-setup.exe)**
+**[下载 Kanso 1.2.2 Windows 安装包（129 MB）](https://kanso-updates-1544476310.cos.ap-guangzhou.myqcloud.com/windows/kanso-1.2.2-setup.exe)**
 
-[查看版本说明和校验值](https://github.com/kkse7en/Kanso-Download/releases/tag/v1.2.1) · [Gitee 下载页](https://gitee.com/Kkkk0707/kansomusic-downloads)
+[查看版本说明和校验值](https://github.com/kkse7en/Kanso-Download/releases/tag/v1.2.2) · [Gitee 下载页](https://gitee.com/Kkkk0707/kansomusic-downloads)
 
 ## 为什么选择 Kanso？
 
